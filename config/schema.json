@@ -1,0 +1,30 @@
+{
+  "intents": [
+    "ask_major_info",
+    "ask_university_info",
+    "ask_admission_score",
+    "ask_tuition_fees",
+    "ask_scholarship",
+    "ask_study_plan",
+    "ask_internship",
+    "ask_job_opportunities",
+    "ask_job_requirements",
+    "out_of_scope"
+  ],
+  "slots": [
+    "major_name",
+    "university_name",
+    "city",
+    "job_title",
+    "degree_level",
+    "date",
+    "skill"
+  ],
+  "slot_tagging_scheme": "BIO",
+  "tag_prefixes": ["B", "I", "O"],
+  "normalization": {
+    "remove_diacritics": true,
+    "remove_tatweel": true,
+    "normalize_alef_forms": true
+  }
+}

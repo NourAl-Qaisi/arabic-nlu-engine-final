@@ -1,0 +1,301 @@
+﻿id,text,intent,slots_json,language_style,source,split,review_status
+T001,شو تخصص هندسة الشبكات؟,ask_major_info,"{""major_name"":""هندسة الشبكات""}",Dialect,LLM-generated,Test,Reviewed
+T002,ما الذي يتعلمه الطالب في تخصص العلاج الطبيعي؟,ask_major_info,"{""major_name"":""العلاج الطبيعي""}",MSA,LLM-generated,Test,Reviewed
+T003,biddi a3raf iza Data Science monaseb إلي؟,ask_major_info,"{""major_name"":""Data Science""}",Mixed,LLM-generated,Test,Reviewed
+T004,هل جامعة مؤتة جامعة حكومية؟,ask_university_info,"{""university_name"":""جامعة مؤتة""}",MSA,LLM-generated,Test,Reviewed
+T005,شو الخدمات اللي بتوفرها جامعة البلقاء التطبيقية؟,ask_university_info,"{""university_name"":""جامعة البلقاء التطبيقية""}",Dialect,LLM-generated,Test,Reviewed
+T006,wen mawqe3 jami3et al-yarmouk fi irbid?,ask_university_info,"{""university_name"":""jami3et al-yarmouk"",""city"":""irbid""}",Arabizi,LLM-generated,Test,Reviewed
+T007,شو معدل القبول المتوقع لتخصص العلاج الطبيعي؟,ask_admission_score,"{""major_name"":""العلاج الطبيعي""}",Dialect,LLM-generated,Test,Reviewed
+T008,ما الحد الأدنى لمعدل الثانوية لدخول تخصص الهندسة المدنية؟,ask_admission_score,"{""major_name"":""الهندسة المدنية""}",MSA,LLM-generated,Test,Reviewed
+T009,kam lazim ykoun el mo3adal la computer engineering?,ask_admission_score,"{""major_name"":""computer engineering""}",Mixed,LLM-generated,Test,Reviewed
+T010,بكم بتوصل رسوم الساعة المعتمدة لتخصص القانون؟,ask_tuition_fees,"{""major_name"":""القانون""}",Dialect,LLM-generated,Test,Reviewed
+T011,ما رسوم التسجيل في جامعة مؤتة؟,ask_tuition_fees,"{""university_name"":""جامعة مؤتة""}",MSA,LLM-generated,Test,Reviewed
+T012,bdi a3raf cost el credit hour la accounting,ask_tuition_fees,"{""major_name"":""accounting""}",Mixed,LLM-generated,Test,Reviewed
+T013,هل تقدم الجامعات منحًا لتخصص الهندسة المدنية؟,ask_scholarship,"{""major_name"":""الهندسة المدنية""}",MSA,LLM-generated,Test,Reviewed
+T014,في دعم مالي للطلاب بمرحلة الدكتوراه؟,ask_scholarship,"{""degree_level"":""الدكتوراه""}",Dialect,LLM-generated,Test,Reviewed
+T015,fi scholarship lal students fi major pharmacy?,ask_scholarship,"{""major_name"":""pharmacy""}",Mixed,LLM-generated,Test,Reviewed
+T016,شو مواد تخصص العلاج الطبيعي؟,ask_study_plan,"{""major_name"":""العلاج الطبيعي""}",Dialect,LLM-generated,Test,Reviewed
+T017,ما الخطة الدراسية لتخصص القانون؟,ask_study_plan,"{""major_name"":""القانون""}",MSA,LLM-generated,Test,Reviewed
+T018,shu el subjects eli bedrosha taleb cybersecurity?,ask_study_plan,"{""major_name"":""cybersecurity""}",Mixed,LLM-generated,Test,Reviewed
+T019,بدي تدريب صيفي كـ Data Analyst في إربد.,ask_internship,"{""job_title"":""Data Analyst"",""city"":""إربد"",""date"":""صيفي""}",Mixed,LLM-generated,Test,Reviewed
+T020,هل توفر الجامعة تدريبًا عمليًا لطلاب هندسة الحاسوب؟,ask_internship,"{""major_name"":""هندسة الحاسوب""}",MSA,LLM-generated,Test,Reviewed
+T021,fi internship lal graphic designers fi Amman?,ask_internship,"{""job_title"":""graphic designers"",""city"":""Amman""}",Mixed,LLM-generated,Test,Reviewed
+T022,في شواغر لمحاسبين حديثي التخرج في الزرقاء؟,ask_job_opportunities,"{""job_title"":""محاسبين"",""city"":""الزرقاء""}",Dialect,LLM-generated,Test,Reviewed
+T023,أبحث عن وظيفة محلل بيانات.,ask_job_opportunities,"{""job_title"":""محلل بيانات""}",MSA,LLM-generated,Test,Reviewed
+T024,bdi job ka network engineer bl zarqa,ask_job_opportunities,"{""job_title"":""network engineer"",""city"":""zarqa""}",Mixed,LLM-generated,Test,Reviewed
+T025,شو المهارات المطلوبة لوظيفة DevOps Engineer؟,ask_job_requirements,"{""job_title"":""DevOps Engineer""}",Mixed,LLM-generated,Test,Reviewed
+T026,ما الخبرات اللازمة للعمل كمحلل بيانات؟,ask_job_requirements,"{""job_title"":""محلل بيانات""}",MSA,LLM-generated,Test,Reviewed
+T027,shu lazim a3raf abel ma atqadam la graphic designer?,ask_job_requirements,"{""job_title"":""graphic designer""}",Mixed,LLM-generated,Test,Reviewed
+T028,مين فاز بكأس العالم 2018؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T029,كم الساعة الآن في كندا؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T030,اعطيني وصفة شوربة عدس,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T031,ما طبيعة تخصص نظم المعلومات الإدارية؟,ask_major_info,"{""major_name"":""نظم المعلومات الإدارية""}",MSA,LLM-generated,Test,Reviewed
+T032,شو بدرسوا بتخصص هندسة الطاقة؟,ask_major_info,"{""major_name"":""هندسة الطاقة""}",Dialect,LLM-generated,Test,Reviewed
+T033,Is تخصص الذكاء الاصطناعي مناسب للي بحب الرياضيات؟,ask_major_info,"{""major_name"":""الذكاء الاصطناعي""}",Mixed,LLM-generated,Test,Reviewed
+T034,ما الكليات الموجودة في جامعة الحسين بن طلال؟,ask_university_info,"{""university_name"":""جامعة الحسين بن طلال""}",MSA,LLM-generated,Test,Reviewed
+T035,شو نظام الدراسة بجامعة الزيتونة؟,ask_university_info,"{""university_name"":""جامعة الزيتونة""}",Dialect,LLM-generated,Test,Reviewed
+T036,wen jami3et al-balqa el tatbi2iye?,ask_university_info,"{""university_name"":""jami3et al-balqa el tatbi2iye""}",Arabizi,LLM-generated,Test,Reviewed
+T037,كم معدل قبول الصيدلة في جامعة العلوم والتكنولوجيا؟,ask_admission_score,"{""major_name"":""الصيدلة"",""university_name"":""جامعة العلوم والتكنولوجيا""}",MSA,LLM-generated,Test,Reviewed
+T038,شو معدل القبول لتخصص التمريض بالجامعة الهاشمية؟,ask_admission_score,"{""major_name"":""التمريض"",""university_name"":""الجامعة الهاشمية""}",Dialect,LLM-generated,Test,Reviewed
+T039,kam mo3adal el 2obool la هندسة مدنية?,ask_admission_score,"{""major_name"":""هندسة مدنية""}",Mixed,LLM-generated,Test,Reviewed
+T040,كم تكلفة الساعة المعتمدة في تخصص نظم المعلومات؟,ask_tuition_fees,"{""major_name"":""نظم المعلومات""}",MSA,LLM-generated,Test,Reviewed
+T041,قديش رسوم تخصص الصيدلة بجامعة اليرموك؟,ask_tuition_fees,"{""major_name"":""الصيدلة"",""university_name"":""جامعة اليرموك""}",Dialect,LLM-generated,Test,Reviewed
+T042,how much are رسوم هندسة الميكاترونكس؟,ask_tuition_fees,"{""major_name"":""هندسة الميكاترونكس""}",Mixed,LLM-generated,Test,Reviewed
+T043,أرغب في معرفة المنح المتاحة لطلاب الماجستير.,ask_scholarship,"{""degree_level"":""الماجستير""}",MSA,LLM-generated,Test,Reviewed
+T044,في منحة لتخصص التمريض؟,ask_scholarship,"{""major_name"":""التمريض""}",Dialect,LLM-generated,Test,Reviewed
+T045,are there scholarships لطلاب الدبلوم؟,ask_scholarship,"{""degree_level"":""الدبلوم""}",Mixed,LLM-generated,Test,Reviewed
+T046,ما المواد الأساسية في تخصص هندسة الطاقة؟,ask_study_plan,"{""major_name"":""هندسة الطاقة""}",MSA,LLM-generated,Test,Reviewed
+T047,شو الخطة الدراسية لتخصص نظم المعلومات الإدارية؟,ask_study_plan,"{""major_name"":""نظم المعلومات الإدارية""}",Dialect,LLM-generated,Test,Reviewed
+T048,shu el courses la major nutrition?,ask_study_plan,"{""major_name"":""nutrition""}",Mixed,LLM-generated,Test,Reviewed
+T049,أبحث عن تدريب كـ Marketing Assistant خلال الصيف.,ask_internship,"{""job_title"":""Marketing Assistant"",""date"":""الصيف""}",Mixed,LLM-generated,Test,Reviewed
+T050,وين بلاقي تدريب بتخصص المحاسبة في السلط؟,ask_internship,"{""major_name"":""المحاسبة"",""city"":""السلط""}",Dialect,LLM-generated,Test,Reviewed
+T051,fi summer training lal UI/UX designer?,ask_internship,"{""job_title"":""UI/UX designer""}",Mixed,LLM-generated,Test,Reviewed
+T052,هل توجد شواغر لمهندسي الكهرباء في عمان؟,ask_job_opportunities,"{""job_title"":""مهندسي الكهرباء"",""city"":""عمان""}",MSA,LLM-generated,Test,Reviewed
+T053,بدي أقدم على وظيفة مصمم جرافيك.,ask_job_opportunities,"{""job_title"":""مصمم جرافيك""}",Dialect,LLM-generated,Test,Reviewed
+T054,any openings لوظيفة data engineer في Aqaba?,ask_job_opportunities,"{""job_title"":""data engineer"",""city"":""Aqaba""}",Mixed,LLM-generated,Test,Reviewed
+T055,ما المؤهلات المطلوبة للعمل كمحاسب؟,ask_job_requirements,"{""job_title"":""محاسب""}",MSA,LLM-generated,Test,Reviewed
+T056,شو لازم أتعلم عشان أصير Data Analyst؟,ask_job_requirements,"{""job_title"":""Data Analyst""}",Mixed,LLM-generated,Test,Reviewed
+T057,what skills do I need لوظيفة Network Engineer?,ask_job_requirements,"{""job_title"":""Network Engineer""}",Mixed,LLM-generated,Test,Reviewed
+T058,كيف أغير كلمة مرور حسابي؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T059,ما أفضل طريقة لزراعة النعناع في المنزل؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T060,شو نتيجة المباراة؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T061,ما طبيعة تخصص هندسة الطيران؟,ask_major_info,"{""major_name"":""هندسة الطيران""}",MSA,LLM-generated,Test,Reviewed
+T062,شو طبيعة تخصص التسويق؟,ask_major_info,"{""major_name"":""التسويق""}",Dialect,LLM-generated,Test,Reviewed
+T063,I want to know more عن تخصص الأمن السيبراني.,ask_major_info,"{""major_name"":""الأمن السيبراني""}",Mixed,LLM-generated,Test,Reviewed
+T064,shu ya3ni takhasos el tamreed?,ask_major_info,"{""major_name"":""takhasos el tamreed""}",Arabizi,LLM-generated,Test,Reviewed
+T065,هل تخصص التصميم الداخلي يعتمد على الرسم؟,ask_major_info,"{""major_name"":""التصميم الداخلي""}",MSA,LLM-generated,Test,Reviewed
+T066,بدي معلومات عن تخصص التغذية العلاجية.,ask_major_info,"{""major_name"":""التغذية العلاجية""}",Dialect,LLM-generated,Test,Reviewed
+T067,Is هندسة الميكاترونكس تخصص هندسي؟,ask_major_info,"{""major_name"":""هندسة الميكاترونكس""}",Mixed,LLM-generated,Test,Reviewed
+T068,ما طبيعة دراسه تخصص اللغة الإنجليزية؟,ask_major_info,"{""major_name"":""اللغة الإنجليزية""}",MSA,LLM-generated,Test,Reviewed
+T069,شو يعني تخصص علم البيانات؟,ask_major_info,"{""major_name"":""علم البيانات""}",Dialect,LLM-generated,Test,Reviewed
+T070,bdi a3raf 3an takhasos el qanoon,ask_major_info,"{""major_name"":""takhasos el qanoon""}",Arabizi,LLM-generated,Test,Reviewed
+T071,هل تخصص المحاسبة مناسب للعمل في البنوك؟,ask_major_info,"{""major_name"":""المحاسبة""}",MSA,LLM-generated,Test,Reviewed
+T072,احكيلي عن تخصص العلاج الوظيفي.,ask_major_info,"{""major_name"":""العلاج الوظيفي""}",Dialect,LLM-generated,Test,Reviewed
+T073,Can you explain تخصص هندسة الحاسوب?,ask_major_info,"{""major_name"":""هندسة الحاسوب""}",Mixed,LLM-generated,Test,Reviewed
+T074,ما المجالات التي يغطيها تخصص الذكاء الاصطناعي؟,ask_major_info,"{""major_name"":""الذكاء الاصطناعي""}",MSA,LLM-generated,Test,Reviewed
+T075,شو طبيعة تخصص إدارة سلاسل التوريد؟,ask_major_info,"{""major_name"":""إدارة سلاسل التوريد""}",Dialect,LLM-generated,Test,Reviewed
+T076,shu howwe takhasos el handaseh el madaniyeh?,ask_major_info,"{""major_name"":""takhasos el handaseh el madaniyeh""}",Arabizi,LLM-generated,Test,Reviewed
+T077,Is تخصص نظم المعلومات قريب من علوم الحاسوب؟,ask_major_info,"{""major_name"":""نظم المعلومات""}",Mixed,LLM-generated,Test,Reviewed
+T078,أريد معرفة طبيعة تخصص الصيدلة.,ask_major_info,"{""major_name"":""الصيدلة""}",MSA,LLM-generated,Test,Reviewed
+T079,شو بدرس طالب تخصص الإعلام الرقمي؟,ask_major_info,"{""major_name"":""الإعلام الرقمي""}",Dialect,LLM-generated,Test,Reviewed
+T080,bdi a3ref aktar 3an تخصص هندسة الطاقة,ask_major_info,"{""major_name"":""هندسة الطاقة""}",Mixed,LLM-generated,Test,Reviewed
+T081,ما المهارات التي يكتسبها خريج تخصص التمريض؟,ask_major_info,"{""major_name"":""التمريض""}",MSA,LLM-generated,Test,Reviewed
+T082,شو طبيعة تخصص علم النفس؟,ask_major_info,"{""major_name"":""علم النفس""}",Dialect,LLM-generated,Test,Reviewed
+T083,Could you explain تخصص إدارة الأعمال؟,ask_major_info,"{""major_name"":""إدارة الأعمال""}",Mixed,LLM-generated,Test,Reviewed
+T084,ما موقع جامعة آل البيت؟,ask_university_info,"{""university_name"":""جامعة آل البيت""}",MSA,LLM-generated,Test,Reviewed
+T085,وين موجودة الجامعة الهاشمية؟,ask_university_info,"{""university_name"":""الجامعة الهاشمية""}",Dialect,LLM-generated,Test,Reviewed
+T086,Is جامعة البتراء private or public?,ask_university_info,"{""university_name"":""جامعة البتراء""}",Mixed,LLM-generated,Test,Reviewed
+T087,shu esma el jami3a el mawjoudeh fi ma3an?,ask_university_info,"{""city"":""ma3an""}",Arabizi,LLM-generated,Test,Reviewed
+T088,ما الكليات المتاحه في جامعة جرش؟,ask_university_info,"{""university_name"":""جامعة جرش""}",MSA,LLM-generated,Test,Reviewed
+T089,احكيلي عن جامعة الإسراء.,ask_university_info,"{""university_name"":""جامعة الإسراء""}",Dialect,LLM-generated,Test,Reviewed
+T090,Where is جامعة الأميرة سمية located?,ask_university_info,"{""university_name"":""جامعة الأميرة سمية""}",Mixed,LLM-generated,Test,Reviewed
+T091,هل جامعة الطفيلة التقنية حكومية؟,ask_university_info,"{""university_name"":""جامعة الطفيلة التقنية""}",MSA,LLM-generated,Test,Reviewed
+T092,شو في جامعات بمدينة العقبة؟,ask_university_info,"{""city"":""العقبة""}",Dialect,LLM-generated,Test,Reviewed
+T093,wen mawqe3 jami3et al-hussein bin talal?,ask_university_info,"{""university_name"":""jami3et al-hussein bin talal""}",Arabizi,LLM-generated,Test,Reviewed
+T094,ما التخصصات المتوفرة في جامعة فيلادلفيا؟,ask_university_info,"{""university_name"":""جامعة فيلادلفيا""}",MSA,LLM-generated,Test,Reviewed
+T095,كيف نظام التعليم في جامعة عمان الأهلية؟,ask_university_info,"{""university_name"":""جامعة عمان الأهلية""}",MSA,LLM-generated,Test,Reviewed
+T096,شو عنوان جامعة الشرق الاوسط؟,ask_university_info,"{""university_name"":""جامعة الشرق الاوسط""}",Dialect,LLM-generated,Test,Reviewed
+T097,Is جامعة جدارا located in Irbid?,ask_university_info,"{""university_name"":""جامعة جدارا"",""city"":""Irbid""}",Mixed,LLM-generated,Test,Reviewed
+T098,هل توجد جامعة حكومية في الكرك؟,ask_university_info,"{""city"":""الكرك""}",MSA,LLM-generated,Test,Reviewed
+T099,bdi ma3loumat 3an jami3et al-zaytooneh,ask_university_info,"{""university_name"":""jami3et al-zaytooneh""}",Arabizi,LLM-generated,Test,Reviewed
+T100,شو المرافق الموجودة بجامعة العلوم التطبيقية؟,ask_university_info,"{""university_name"":""جامعة العلوم التطبيقية""}",Dialect,LLM-generated,Test,Reviewed
+T101,شو طبيعة تخصص هندسة الاتصالات؟,ask_major_info,"{""major_name"":""هندسة الاتصالات""}",Dialect,LLM-generated,Test,Reviewed
+T102,I want to know more عن تخصص إدارة الأعمال.,ask_major_info,"{""major_name"":""إدارة الأعمال""}",Mixed,LLM-generated,Test,Reviewed
+T103,ما موقع جامعة اليرموك في الأردن؟,ask_university_info,"{""university_name"":""جامعة اليرموك""}",MSA,LLM-generated,Test,Reviewed
+T104,وين موجودة جامعة الحسين التقنية؟,ask_university_info,"{""university_name"":""جامعة الحسين التقنية""}",Dialect,LLM-generated,Test,Reviewed
+T105,Is جامعة العلوم التطبيقية in Amman?,ask_university_info,"{""university_name"":""جامعة العلوم التطبيقية"",""city"":""Amman""}",Mixed,LLM-generated,Test,Reviewed
+T106,wen jami3et al-zarqa?,ask_university_info,"{""university_name"":""jami3et al-zarqa""}",Arabizi,LLM-generated,Test,Reviewed
+T107,شو الجامعات الموجودة في مدينة إربد؟,ask_university_info,"{""city"":""إربد""}",Dialect,LLM-generated,Test,Reviewed
+T108,كم معدل القبول لتخصص الهندسة الكهربائية؟,ask_admission_score,"{""major_name"":""الهندسة الكهربائية""}",Dialect,LLM-generated,Test,Reviewed
+T109,ما معدل القبول المطلوب لدراسة الصيدلة؟,ask_admission_score,"{""major_name"":""الصيدلة""}",MSA,LLM-generated,Test,Reviewed
+T110,kam lazim mo3adali la2bal takhasos accounting?,ask_admission_score,"{""major_name"":""accounting""}",Mixed,LLM-generated,Test,Reviewed
+T111,شو معدل قبول تخصص الطب البيطري؟,ask_admission_score,"{""major_name"":""الطب البيطري""}",Dialect,LLM-generated,Test,Reviewed
+T112,هل معدل 85 بسمحلي أدرس هندسة الحاسوب؟,ask_admission_score,"{""major_name"":""هندسة الحاسوب""}",Dialect,LLM-generated,Test,Reviewed
+T113,ما الحد الأدنى لمعدل القبول في تخصص القانون؟,ask_admission_score,"{""major_name"":""القانون""}",MSA,LLM-generated,Test,Reviewed
+T114,bdi a3raf kam mo3adal el 2obool la nursing,ask_admission_score,"{""major_name"":""nursing""}",Mixed,LLM-generated,Test,Reviewed
+T115,قديش لازم يكون معدلي لتخصص علم البيانات؟,ask_admission_score,"{""major_name"":""علم البيانات""}",Dialect,LLM-generated,Test,Reviewed
+T116,Does معدل القبول لتخصص التمريض differ between universities?,ask_admission_score,"{""major_name"":""التمريض""}",Mixed,LLM-generated,Test,Reviewed
+T117,كم معدل القبول في تخصص التصميم الداخلي؟,ask_admission_score,"{""major_name"":""التصميم الداخلي""}",MSA,LLM-generated,Test,Reviewed
+T118,shu el mo3adal el matloob la handaset el mechatronics?,ask_admission_score,"{""major_name"":""handaset el mechatronics""}",Mixed,LLM-generated,Test,Reviewed
+T119,كم رسوم دراسة الهندسة الكهربائية؟,ask_tuition_fees,"{""major_name"":""الهندسة الكهربائية""}",MSA,LLM-generated,Test,Reviewed
+T120,قديش سعر الساعة لتخصص الصيدلة؟,ask_tuition_fees,"{""major_name"":""الصيدلة""}",Dialect,LLM-generated,Test,Reviewed
+T121,How much is the tuition لتخصص المحاسبة؟,ask_tuition_fees,"{""major_name"":""المحاسبة""}",Mixed,LLM-generated,Test,Reviewed
+T122,kam se3er el sa3a la takhasos el qanoon?,ask_tuition_fees,"{""major_name"":""takhasos el qanoon""}",Arabizi,LLM-generated,Test,Reviewed
+T123,ما تكلفة دراسة الهندسة المدنية في جامعة مؤتة؟,ask_tuition_fees,"{""major_name"":""الهندسة المدنية"",""university_name"":""جامعة مؤتة""}",MSA,LLM-generated,Test,Reviewed
+T124,بكم الساعة المعتمدة لتخصص التمريض؟,ask_tuition_fees,"{""major_name"":""التمريض""}",Dialect,LLM-generated,Test,Reviewed
+T125,What is the tuition fee لتخصص Data Science?,ask_tuition_fees,"{""major_name"":""Data Science""}",Mixed,LLM-generated,Test,Reviewed
+T126,كم تكلفة الفصل الدراسي في تخصص إدارة الأعمال؟,ask_tuition_fees,"{""major_name"":""إدارة الأعمال""}",MSA,LLM-generated,Test,Reviewed
+T127,قديش رسوم تخصص هندسة الاتصالات بجامعة البلقاء التطبيقية؟,ask_tuition_fees,"{""major_name"":""هندسة الاتصالات"",""university_name"":""جامعة البلقاء التطبيقية""}",Dialect,LLM-generated,Test,Reviewed
+T128,bdi a3raf tuition fees la computer science,ask_tuition_fees,"{""major_name"":""computer science""}",Mixed,LLM-generated,Test,Reviewed
+T129,ما رسوم التسجيل في تخصص التصميم الداخلي؟,ask_tuition_fees,"{""major_name"":""التصميم الداخلي""}",MSA,LLM-generated,Test,Reviewed
+T130,هل توجد منح دراسية لتخصص الصيدلة؟,ask_scholarship,"{""major_name"":""الصيدلة""}",MSA,LLM-generated,Test,Reviewed
+T131,في منح للطلاب اللي بدهم يدرسوا هندسة؟,ask_scholarship,"{""major_name"":""هندسة""}",Dialect,LLM-generated,Test,Reviewed
+T132,Are there scholarships for students studying القانون?,ask_scholarship,"{""major_name"":""القانون""}",Mixed,LLM-generated,Test,Reviewed
+T133,hal fi menah lal bachelor students?,ask_scholarship,"{""degree_level"":""bachelor""}",Mixed,LLM-generated,Test,Reviewed
+T134,ما شروط الحصول على منحة لمرحلة الدكتوراه؟,ask_scholarship,"{""degree_level"":""الدكتوراه""}",MSA,LLM-generated,Test,Reviewed
+T135,كيف بقدر أحصل على منحة لتخصص علم البيانات؟,ask_scholarship,"{""major_name"":""علم البيانات""}",Dialect,LLM-generated,Test,Reviewed
+T136,Is there financial support لطلاب الماجستير؟,ask_scholarship,"{""degree_level"":""الماجستير""}",Mixed,LLM-generated,Test,Reviewed
+T137,bdi menha la takhasos el handaseh el kahraba2iyeh,ask_scholarship,"{""major_name"":""takhasos el handaseh el kahraba2iyeh""}",Arabizi,LLM-generated,Test,Reviewed
+T138,هل تقدم الجامعة منحًا لطلاب البكالوريوس؟,ask_scholarship,"{""degree_level"":""البكالوريوس""}",MSA,LLM-generated,Test,Reviewed
+T139,في scholarships للطلاب الدوليين؟,ask_scholarship,{},Mixed,LLM-generated,Test,Reviewed
+T140,ما المنح المتاحة لدراسة التمريض؟,ask_scholarship,"{""major_name"":""التمريض""}",MSA,LLM-generated,Test,Reviewed
+T141,شو المواد اللي بدرسها طالب هندسة الاتصالات؟,ask_study_plan,"{""major_name"":""هندسة الاتصالات""}",Dialect,LLM-generated,Test,Reviewed
+T142,ما الخطة الدراسية لتخصص الطب البيطري؟,ask_study_plan,"{""major_name"":""الطب البيطري""}",MSA,LLM-generated,Test,Reviewed
+T143,shu el courses la major business administration?,ask_study_plan,"{""major_name"":""business administration""}",Mixed,LLM-generated,Test,Reviewed
+T144,شو مواد تخصص التصميم الداخلي؟,ask_study_plan,"{""major_name"":""التصميم الداخلي""}",Dialect,LLM-generated,Test,Reviewed
+T145,ما المواد الأساسية في تخصص الهندسة الكهربائية؟,ask_study_plan,"{""major_name"":""الهندسة الكهربائية""}",MSA,LLM-generated,Test,Reviewed
+T146,bdi a3raf el study plan la computer engineering,ask_study_plan,"{""major_name"":""computer engineering""}",Mixed,LLM-generated,Test,Reviewed
+T147,شو المواد المطلوبة بأول سنة في تخصص القانون؟,ask_study_plan,"{""major_name"":""القانون""}",Dialect,LLM-generated,Test,Reviewed
+T148,ما متطلبات الخطة الدراسية لتخصص علم البيانات؟,ask_study_plan,"{""major_name"":""علم البيانات""}",MSA,LLM-generated,Test,Reviewed
+T149,shu el subjects la takhasos el pharmacy?,ask_study_plan,"{""major_name"":""takhasos el pharmacy""}",Mixed,LLM-generated,Test,Reviewed
+T150,شو المواد الاختيارية بتخصص إدارة الأعمال؟,ask_study_plan,"{""major_name"":""إدارة الأعمال""}",Dialect,LLM-generated,Test,Reviewed
+T151,ما عدد الساعات المطلوبة لتخصص التمريض؟,ask_study_plan,"{""major_name"":""التمريض""}",MSA,LLM-generated,Test,Reviewed
+T152,بدي تدريب كـ Graphic Designer في عمان.,ask_internship,"{""job_title"":""Graphic Designer"",""city"":""عمان""}",Mixed,LLM-generated,Test,Reviewed
+T153,هل يوجد تدريب صيفي لطلاب المحاسبة؟,ask_internship,"{""major_name"":""المحاسبة"",""date"":""صيفي""}",MSA,LLM-generated,Test,Reviewed
+T154,fi internship la marketing assistant fi irbid?,ask_internship,"{""job_title"":""marketing assistant"",""city"":""irbid""}",Mixed,LLM-generated,Test,Reviewed
+T155,وين ممكن ألاقي تدريب بتخصص الشبكات؟,ask_internship,"{""major_name"":""الشبكات""}",Dialect,LLM-generated,Test,Reviewed
+T156,أبحث عن فرصة تدريب كـ محلل بيانات خلال شهر 8.,ask_internship,"{""job_title"":""محلل بيانات"",""date"":""شهر 8""}",Mixed,LLM-generated,Test,Reviewed
+T157,Is there a QA internship في الزرقاء؟,ask_internship,"{""job_title"":""QA"",""city"":""الزرقاء""}",Mixed,LLM-generated,Test,Reviewed
+T158,biddi atdarab fi majal cybersecurity,ask_internship,"{""major_name"":""cybersecurity""}",Mixed,LLM-generated,Test,Reviewed
+T159,في تدريب Backend Developer للطلاب؟,ask_internship,"{""job_title"":""Backend Developer""}",Mixed,LLM-generated,Test,Reviewed
+T160,هل تتوفر فرص تدريب في تخصص الهندسة المدنية؟,ask_internship,"{""major_name"":""الهندسة المدنية""}",MSA,LLM-generated,Test,Reviewed
+T161,وين بلاقي تدريب صيفي لتخصص التمريض في عمان؟,ask_internship,"{""major_name"":""التمريض"",""date"":""صيفي"",""city"":""عمان""}",Dialect,LLM-generated,Test,Reviewed
+T162,looking for internship كـ UI UX designer,ask_internship,"{""job_title"":""UI UX designer""}",Mixed,LLM-generated,Test,Reviewed
+T163,هل توجد وظائف لمهندسي الاتصالات في الأردن؟,ask_job_opportunities,"{""job_title"":""مهندسي الاتصالات""}",MSA,LLM-generated,Test,Reviewed
+T164,بدي أشتغل مصمم داخلي، في شواغر؟,ask_job_opportunities,"{""job_title"":""مصمم داخلي""}",Dialect,LLM-generated,Test,Reviewed
+T165,Are there job openings for محاسبين in Amman?,ask_job_opportunities,"{""job_title"":""محاسبين"",""city"":""Amman""}",Mixed,LLM-generated,Test,Reviewed
+T166,fi jobs lal data analysts fi Jordan?,ask_job_opportunities,"{""job_title"":""data analysts""}",Mixed,LLM-generated,Test,Reviewed
+T167,أبحث عن فرص عمل كأخصائي تسويق رقمي.,ask_job_opportunities,"{""job_title"":""أخصائي تسويق رقمي""}",MSA,LLM-generated,Test,Reviewed
+T168,شو في وظائف لمهندسي الكهرباء بإربد؟,ask_job_opportunities,"{""job_title"":""مهندسي الكهرباء"",""city"":""إربد""}",Dialect,LLM-generated,Test,Reviewed
+T169,Can I find a job as a Network Administrator بعمان?,ask_job_opportunities,"{""job_title"":""Network Administrator"",""city"":""عمان""}",Mixed,LLM-generated,Test,Reviewed
+T170,wen fi jobs la graphic designers?,ask_job_opportunities,"{""job_title"":""graphic designers""}",Mixed,LLM-generated,Test,Reviewed
+T171,هل توجد وظائف لخريجي تخصص نظم المعلومات؟,ask_job_opportunities,"{""major_name"":""نظم المعلومات""}",MSA,LLM-generated,Test,Reviewed
+T172,بدي وظيفة كـ محاسب في السلط.,ask_job_opportunities,"{""job_title"":""محاسب"",""city"":""السلط""}",Mixed,LLM-generated,Test,Reviewed
+T173,Are there vacancies for مهندسي البرمجيات?,ask_job_opportunities,"{""job_title"":""مهندسي البرمجيات""}",Mixed,LLM-generated,Test,Reviewed
+T174,ما المهارات التقنية المطلوبة لوظيفة محلل بيانات؟,ask_job_requirements,"{""job_title"":""محلل بيانات""}",MSA,LLM-generated,Test,Reviewed
+T175,شو لازم أتعلم عشان أشتغل كـ Network Engineer؟,ask_job_requirements,"{""job_title"":""Network Engineer""}",Mixed,LLM-generated,Test,Reviewed
+T176,what skills are required لوظيفة UI UX designer?,ask_job_requirements,"{""job_title"":""UI UX designer""}",Mixed,LLM-generated,Test,Reviewed
+T177,shu el requirements la job software developer?,ask_job_requirements,"{""job_title"":""software developer""}",Mixed,LLM-generated,Test,Reviewed
+T178,ما المؤهلات المطلوبة للعمل كأخصائي تسويق؟,ask_job_requirements,"{""job_title"":""أخصائي تسويق""}",MSA,LLM-generated,Test,Reviewed
+T179,شو الخبرة اللي لازم تكون عندي لوظيفة DevOps Engineer؟,ask_job_requirements,"{""job_title"":""DevOps Engineer""}",Mixed,LLM-generated,Test,Reviewed
+T180,هل SQL مهارة مطلوبة لوظيفة Data Analyst؟,ask_job_requirements,"{""job_title"":""Data Analyst"",""skill"":""SQL""}",Mixed,LLM-generated,Test,Reviewed
+T181,ما المهارات الأساسية للعمل كمصمم جرافيك؟,ask_job_requirements,"{""job_title"":""مصمم جرافيك""}",MSA,LLM-generated,Test,Reviewed
+T182,shu el skills el lazme la accountant?,ask_job_requirements,"{""job_title"":""accountant""}",Mixed,LLM-generated,Test,Reviewed
+T183,شو لازم أعرف قبل ما أقدم على وظيفة QA Engineer؟,ask_job_requirements,"{""job_title"":""QA Engineer""}",Mixed,LLM-generated,Test,Reviewed
+T184,ما الشهادات المطلوبة للعمل كمهندس شبكات؟,ask_job_requirements,"{""job_title"":""مهندس شبكات""}",MSA,LLM-generated,Test,Reviewed
+T185,كيف أطبخ الملوخية؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T186,شو عاصمة Spain؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T187,شو أفضل فيلم كوميدي؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T188,كيف بقدر أرتب غرفتي؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T189,أريد معرفة حالة الطقس في لندن.,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T190,كيف بقدر أصلح phone screen تبعي؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T191,وين أقدر أشتري لابتوب جديد؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T192,ما طريقة عمل القهوة العربية؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T193,shu a7san taree2a la3mel pizza?,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T194,هل يمكنك تلخيص رواية البؤساء؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T195,بدي أعرف نتيجة مباراة الأردن اليوم.,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T196,كيف بقدر أغير Instagram password؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T197,ما أفضل الأماكن السياحية في تركيا؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T198,وين بلاقي مطعم شاورما منيح؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T199,bdi a3raf keef ashtari car,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T200,ما فوائد ممارسة رياضة المشي؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T201,ما طبيعة تخصص علم الاجتماع؟,ask_major_info,"{""major_name"":""علم الاجتماع""}",MSA,LLM-generated,Test,Reviewed
+T202,شو بدرسوا بتخصص هندسة البترول؟,ask_major_info,"{""major_name"":""هندسة البترول""}",Dialect,LLM-generated,Test,Reviewed
+T203,Is تخصص العلاج التنفسي مناسب للي بحب العلوم؟,ask_major_info,"{""major_name"":""العلاج التنفسي""}",Mixed,LLM-generated,Test,Reviewed
+T204,biddi a3raf 3an takhasos el handaseh el zera3iyeh,ask_major_info,"{""major_name"":""takhasos el handaseh el zera3iyeh""}",Arabizi,LLM-generated,Test,Reviewed
+T205,هل تخصص الأمن الغذائي من التخصصات العلمية؟,ask_major_info,"{""major_name"":""الأمن الغذائي""}",MSA,LLM-generated,Test,Reviewed
+T206,احكيلي عن تخصص هندسة العمارة.,ask_major_info,"{""major_name"":""هندسة العمارة""}",Dialect,LLM-generated,Test,Reviewed
+T207,What do students study في تخصص الطب البيطري؟,ask_major_info,"{""major_name"":""الطب البيطري""}",Mixed,LLM-generated,Test,Reviewed
+T208,ممكن تشرحلي تخصص التغذية العلاجية وشو مجالاته؟,ask_major_info,"{""major_name"":""التغذية العلاجية""}",Dialect,LLM-generated,Test,Reviewed
+T209,أريد التعرف على تخصص هندسة البيئة.,ask_major_info,"{""major_name"":""هندسة البيئة""}",MSA,LLM-generated,Test,Reviewed
+T210,ما موقع جامعة الحسين بن طلال؟,ask_university_info,"{""university_name"":""جامعة الحسين بن طلال""}",MSA,LLM-generated,Test,Reviewed
+T211,وين موجودة جامعة جرش؟,ask_university_info,"{""university_name"":""جامعة جرش""}",Dialect,LLM-generated,Test,Reviewed
+T212,Is جامعة عمان العربية located in Amman?,ask_university_info,"{""university_name"":""جامعة عمان العربية"",""city"":""Amman""}",Mixed,LLM-generated,Test,Reviewed
+T213,wen mawqe3 jami3et al-hashimiyeh?,ask_university_info,"{""university_name"":""jami3et al-hashimiyeh""}",Arabizi,LLM-generated,Test,Reviewed
+T214,هل جامعة فيلادلفيا معترف بها؟,ask_university_info,"{""university_name"":""جامعة فيلادلفيا""}",MSA,LLM-generated,Test,Reviewed
+T215,شو التخصصات اللي بتقدمها جامعة الإسراء؟,ask_university_info,"{""university_name"":""جامعة الإسراء""}",Dialect,LLM-generated,Test,Reviewed
+T216,I need information عن جامعة مؤتة.,ask_university_info,"{""university_name"":""جامعة مؤتة""}",Mixed,LLM-generated,Test,Reviewed
+T217,ما اسم الجامعة الموجودة في مدينة الطفيلة؟,ask_university_info,"{""city"":""الطفيلة""}",MSA,LLM-generated,Test,Reviewed
+T218,shu bte3ref 3an jami3et al-bayt?,ask_university_info,"{""university_name"":""jami3et al-bayt""}",Arabizi,LLM-generated,Test,Reviewed
+T219,كم معدل القبول لتخصص طب الأسنان؟,ask_admission_score,"{""major_name"":""طب الأسنان""}",Dialect,LLM-generated,Test,Reviewed
+T220,ما معدل القبول المطلوب لدراسة الهندسة المعمارية؟,ask_admission_score,"{""major_name"":""الهندسة المعمارية""}",MSA,LLM-generated,Test,Reviewed
+T221,kam lazim ykoun el mo3adal la takhasos el saydaleh?,ask_admission_score,"{""major_name"":""takhasos el saydaleh""}",Arabizi,LLM-generated,Test,Reviewed
+T222,هل معدل 80 بسمحلي أدرس إدارة الأعمال؟,ask_admission_score,"{""major_name"":""إدارة الأعمال""}",Dialect,LLM-generated,Test,Reviewed
+T223,What is the admission average لتخصص هندسة الطيران؟,ask_admission_score,"{""major_name"":""هندسة الطيران""}",Mixed,LLM-generated,Test,Reviewed
+T224,ما الحد الأدنى للقبول في تخصص العلاج الوظيفي؟,ask_admission_score,"{""major_name"":""العلاج الوظيفي""}",MSA,LLM-generated,Test,Reviewed
+T225,قديش لازم أجيب معدل عشان أدخل تخصص القانون؟,ask_admission_score,"{""major_name"":""القانون""}",Dialect,LLM-generated,Test,Reviewed
+T226,biddi a3raf mo3adal el 2obool la handaset el be2a,ask_admission_score,"{""major_name"":""handaset el be2a""}",Arabizi,LLM-generated,Test,Reviewed
+T227,هل يختلف معدل القبول لتخصص التمريض من جامعة لأخرى؟,ask_admission_score,"{""major_name"":""التمريض""}",MSA,LLM-generated,Test,Reviewed
+T228,كم رسوم دراسة الهندسة المعمارية؟,ask_tuition_fees,"{""major_name"":""الهندسة المعمارية""}",MSA,LLM-generated,Test,Reviewed
+T229,قديش تكلفة الساعة لتخصص طب الأسنان؟,ask_tuition_fees,"{""major_name"":""طب الأسنان""}",Dialect,LLM-generated,Test,Reviewed
+T230,What are the tuition fees لتخصص هندسة الطيران؟,ask_tuition_fees,"{""major_name"":""هندسة الطيران""}",Mixed,LLM-generated,Test,Reviewed
+T231,biddi a3raf kam se3er el sa3a la takhasos el tamreed,ask_tuition_fees,"{""major_name"":""takhasos el tamreed""}",Arabizi,LLM-generated,Test,Reviewed
+T232,ما تكلفة دراسة إدارة الأعمال في جامعة اليرموك؟,ask_tuition_fees,"{""major_name"":""إدارة الأعمال"",""university_name"":""جامعة اليرموك""}",MSA,LLM-generated,Test,Reviewed
+T233,كم بدفع للفصل الدراسي بتخصص الهندسة الزراعية؟,ask_tuition_fees,"{""major_name"":""الهندسة الزراعية""}",Dialect,LLM-generated,Test,Reviewed
+T234,Is the tuition fee مرتفع لتخصص الصيدلة؟,ask_tuition_fees,"{""major_name"":""الصيدلة""}",Mixed,LLM-generated,Test,Reviewed
+T235,كم رسوم التسجيل في جامعة الحسين بن طلال؟,ask_tuition_fees,"{""university_name"":""جامعة الحسين بن طلال""}",MSA,LLM-generated,Test,Reviewed
+T236,قديش رسوم تخصص هندسة البيئة؟,ask_tuition_fees,"{""major_name"":""هندسة البيئة""}",Dialect,LLM-generated,Test,Reviewed
+T237,هل توجد منح دراسية لتخصص الهندسة الزراعية؟,ask_scholarship,"{""major_name"":""الهندسة الزراعية""}",MSA,LLM-generated,Test,Reviewed
+T238,في منح لطلاب الدبلوم؟,ask_scholarship,"{""degree_level"":""الدبلوم""}",Dialect,LLM-generated,Test,Reviewed
+T239,Are there scholarships لطلاب تخصص التمريض؟,ask_scholarship,"{""major_name"":""التمريض""}",Mixed,LLM-generated,Test,Reviewed
+T240,hal fi menah la mar7alet el doctorah?,ask_scholarship,"{""degree_level"":""mar7alet el doctorah""}",Arabizi,LLM-generated,Test,Reviewed
+T241,ما شروط التقديم على منح البكالوريوس؟,ask_scholarship,"{""degree_level"":""البكالوريوس""}",MSA,LLM-generated,Test,Reviewed
+T242,كيف بقدر أقدم على منحة لتخصص هندسة العمارة؟,ask_scholarship,"{""major_name"":""هندسة العمارة""}",Dialect,LLM-generated,Test,Reviewed
+T243,Is financial aid available لطلاب الماجستير؟,ask_scholarship,"{""degree_level"":""الماجستير""}",Mixed,LLM-generated,Test,Reviewed
+T244,biddi men7a la takhasos el handaseh el zera3iyeh,ask_scholarship,"{""major_name"":""takhasos el handaseh el zera3iyeh""}",Arabizi,LLM-generated,Test,Reviewed
+T245,ما المنح المتاحة للطلاب الدوليين؟,ask_scholarship,{},MSA,LLM-generated,Test,Reviewed
+T246,شو المواد اللي بدرسها طالب هندسة البترول؟,ask_study_plan,"{""major_name"":""هندسة البترول""}",Dialect,LLM-generated,Test,Reviewed
+T247,ما الخطة الدراسية لتخصص هندسة البيئة؟,ask_study_plan,"{""major_name"":""هندسة البيئة""}",MSA,LLM-generated,Test,Reviewed
+T248,shu el mawad la takhasos el handaseh el zera3iyeh?,ask_study_plan,"{""major_name"":""takhasos el handaseh el zera3iyeh""}",Arabizi,LLM-generated,Test,Reviewed
+T249,شو مواد السنة الأولى بتخصص علم الاجتماع؟,ask_study_plan,"{""major_name"":""علم الاجتماع""}",Dialect,LLM-generated,Test,Reviewed
+T250,What courses are included في تخصص هندسة الاتصالات؟,ask_study_plan,"{""major_name"":""هندسة الاتصالات""}",Mixed,LLM-generated,Test,Reviewed
+T251,ما المواد الأساسية في تخصص العلاج الوظيفي؟,ask_study_plan,"{""major_name"":""العلاج الوظيفي""}",MSA,LLM-generated,Test,Reviewed
+T252,احكيلي عن المواد الاختيارية بتخصص التسويق.,ask_study_plan,"{""major_name"":""التسويق""}",Dialect,LLM-generated,Test,Reviewed
+T253,shu el study plan la takhasos el handaseh el me3mareyeh?,ask_study_plan,"{""major_name"":""takhasos el handaseh el me3mareyeh""}",Arabizi,LLM-generated,Test,Reviewed
+T254,بدي تدريب كـ Network Engineer في عمان.,ask_internship,"{""job_title"":""Network Engineer"",""city"":""عمان""}",Mixed,LLM-generated,Test,Reviewed
+T255,هل توجد فرص تدريب لطلاب هندسة الطيران؟,ask_internship,"{""major_name"":""هندسة الطيران""}",MSA,LLM-generated,Test,Reviewed
+T256,fi internship la graphic designer fi irbid?,ask_internship,"{""job_title"":""graphic designer"",""city"":""irbid""}",Mixed,LLM-generated,Test,Reviewed
+T257,وين بلاقي تدريب كـ Marketing Assistant خلال شهر 9؟,ask_internship,"{""job_title"":""Marketing Assistant"",""date"":""شهر 9""}",Mixed,LLM-generated,Test,Reviewed
+T258,I'm looking for تدريب كـ Data Engineer في الزرقاء.,ask_internship,"{""job_title"":""Data Engineer"",""city"":""الزرقاء""}",Mixed,LLM-generated,Test,Reviewed
+T259,هل يتوفر تدريب عملي لتخصص الهندسة الزراعية؟,ask_internship,"{""major_name"":""الهندسة الزراعية""}",MSA,LLM-generated,Test,Reviewed
+T260,biddi atdarab ka UI UX designer,ask_internship,"{""job_title"":""UI UX designer""}",Mixed,LLM-generated,Test,Reviewed
+T261,شو في تدريب صيفي لتخصص هندسة الاتصالات؟,ask_internship,"{""major_name"":""هندسة الاتصالات"",""date"":""صيفي""}",Dialect,LLM-generated,Test,Reviewed
+T262,هل توجد وظائف لمهندسي الطيران في الأردن؟,ask_job_opportunities,"{""job_title"":""مهندسي الطيران""}",MSA,LLM-generated,Test,Reviewed
+T263,بدي أقدم على وظيفة مساعد إداري في عمان.,ask_job_opportunities,"{""job_title"":""مساعد إداري"",""city"":""عمان""}",Dialect,LLM-generated,Test,Reviewed
+T264,Are there openings for UX Designer في إربد؟,ask_job_opportunities,"{""job_title"":""UX Designer"",""city"":""إربد""}",Mixed,LLM-generated,Test,Reviewed
+T265,biddi ashtaghil ka mo7aseb fi al-zarqa,ask_job_opportunities,"{""job_title"":""mo7aseb"",""city"":""al-zarqa""}",Arabizi,LLM-generated,Test,Reviewed
+T266,أبحث عن وظيفة مهندس زراعي.,ask_job_opportunities,"{""job_title"":""مهندس زراعي""}",MSA,LLM-generated,Test,Reviewed
+T267,في شواغر لموظفي خدمة العملاء؟,ask_job_opportunities,"{""job_title"":""موظفي خدمة العملاء""}",Dialect,LLM-generated,Test,Reviewed
+T268,I'm searching for a job كـ Project Coordinator.,ask_job_opportunities,"{""job_title"":""Project Coordinator""}",Mixed,LLM-generated,Test,Reviewed
+T269,هل توجد فرص عمل لخريجي تخصص هندسة الاتصالات؟,ask_job_opportunities,"{""major_name"":""هندسة الاتصالات""}",MSA,LLM-generated,Test,Reviewed
+T270,ما المهارات المطلوبة لوظيفة مهندس زراعي؟,ask_job_requirements,"{""job_title"":""مهندس زراعي""}",MSA,LLM-generated,Test,Reviewed
+T271,شو لازم أتعلم عشان أشتغل Project Coordinator؟,ask_job_requirements,"{""job_title"":""Project Coordinator""}",Mixed,LLM-generated,Test,Reviewed
+T272,What skills are needed لوظيفة Customer Support Agent?,ask_job_requirements,"{""job_title"":""Customer Support Agent""}",Mixed,LLM-generated,Test,Reviewed
+T273,shu el requirements la job accountant?,ask_job_requirements,"{""job_title"":""accountant""}",Mixed,LLM-generated,Test,Reviewed
+T274,ما المؤهلات اللازمة للعمل كمهندس طيران؟,ask_job_requirements,"{""job_title"":""مهندس طيران""}",MSA,LLM-generated,Test,Reviewed
+T275,هل Excel مهارة مطلوبة لوظيفة مساعد إداري؟,ask_job_requirements,"{""job_title"":""مساعد إداري"",""skill"":""Excel""}",Mixed,LLM-generated,Test,Reviewed
+T276,شو الخبرات المطلوبة لوظيفة UX Designer؟,ask_job_requirements,"{""job_title"":""UX Designer""}",Dialect,LLM-generated,Test,Reviewed
+T277,What certifications do I need لوظيفة مهندس شبكات?,ask_job_requirements,"{""job_title"":""مهندس شبكات""}",Mixed,LLM-generated,Test,Reviewed
+T278,شو الطريقة المناسبة للعناية بنباتات البيت؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T279,ما عاصمة إيطاليا؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T280,مين فاز بالـ football match الأخير؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T281,شو أفضل طريقة لتنظيف السجاد؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T282,ما الخطوات الأساسية لتعلم العزف على آلة الكمان؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T283,وين أحسن مكان للسياحة في لبنان؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T284,كيف بقدر أوصل تلفوني على Wi-Fi؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T285,ما فوائد شرب الماء صباحًا؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T286,biddi a3raf keef a3mel chocolate cake,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T287,كم عدد سكان اليابان؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T288,شو أحسن مسلسل كوميدي؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T289,كيف بعمل screenshot على اللابتوب؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T290,ما هي عاصمة أستراليا؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T291,وين بلاقي محل لبيع النباتات؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T292,shu a7san taree2a la tartib el waqt?,out_of_scope,{},Arabizi,LLM-generated,Test,Reviewed
+T293,هل يمكنك اقتراح كتاب عن التاريخ؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T294,بدي أعرف كيف أغير خلفية الموبايل.,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T295,كيف الطقس في Paris اليوم؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T296,كيف أزرع شجرة زيتون في الحديقة؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T297,شو نتيجة مباراة كرة السلة؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed
+T298,بتقدر ترشحلي movie حلو؟,out_of_scope,{},Mixed,LLM-generated,Test,Reviewed
+T299,ما طريقة تحضير القهوة التركية؟,out_of_scope,{},MSA,LLM-generated,Test,Reviewed
+T300,وين ممكن أشتري تلفون جديد؟,out_of_scope,{},Dialect,LLM-generated,Test,Reviewed

@@ -33,7 +33,7 @@ Extract only information explicitly stated in the message. Do not infer missing 
 | `job_title` | Job or professional title | QA Engineer |
 | `degree_level` | Degree level | بكالوريوس |
 | `date` | Explicit temporal expression indicating when an event, internship, or study activity takes place or is requested. Includes months, seasons, academic terms, and relative time expressions. | شهر 9، الصيف، صيفي، الفصل الصيفي |
-| `skill` | Skill or technical competency | SQL |
+| `skill` | Skill, technical competency, interpersonal skill, or professional certification explicitly mentioned. | SQL، Python، التواصل، PMP، CCNA |
 
 A message may contain zero, one, or several slots. If a slot is not mentioned, do not create it.
 
